@@ -1,0 +1,29 @@
+DeepSeek-V4.1-Flash-1214 WHT128-HLUT4 Cloud TPU Trillium (v6e-8 / v6e-16 / Colab v6e-1) Engine
+Release: v1.3.0-wave11-1214-trillium-tp3-ring-224g (Wave 11 Stage D+ Applied Ontology — Trillium v6e Pallas-TPU WHT128-HLUT4, 15,744 Routed Experts, 196.6B DDR5 Engram, 32L DeepSeek-ViT, 3L DSpark + ContextLzLookaheadDrafter, Dumitrescu Cap. 5 Safe Subspace Overlay, 9/9 Sub-ISA Invariant Gates S1..S9, Standardized 29,792 B NIST FIPS 205 SLH-DSA-SHA2-256s, .kvblk v2 CRC32C, 22-Standard ISO / 17/17 Inner-ZIP CA-17 / EO N-16-26 & Federal EO 14363 Genesis Mission Conformity Pack)
+SPDX-License-Identifier: Apache-2.0
+Copyright 2026 bespoke ontology (the kitchen)
+
+Licensed under the Apache License, Version 2.0 (the "License").
+
+This product includes software, configuration, tokenizer assets, and quantized
+model weight loaders derived from deepseek-ai/DeepSeek-V4.1-Flash-1214
+(upstream commit 1589ebaad349c28fa53ee02584ff0b48c1728522):
+  Copyright 2026 DeepSeek-AI. All Rights Reserved.
+  Upstream weights licensed under the MIT License.
+
+Co-authorship Attribution:
+  Trillium v6e Pallas-TPU MXU/VPU kernels, C++17 AVX-512 host HLUT4/Engram runtime,
+  isolated C++17 Hugging Face puller, 9/9 Sub-ISA Invariant Gates (S1..S9), Dumitrescu
+  Cap. 5 Safe Subspace Applied Ontology runtime, multi-agent :3081 autonomous
+  co-engineering DHF receipts, and 22-standard ISO / California statutory / Federal
+  EO 14363 verification suite are co-authored inside the kitchen by bespoke ontology
+  (the kitchen), DeepSeek-V4.1-Flash-1214, and Google DeepMind / Gemini (Gemini Carbon
+  & Gemini Neon) & Antigravity.
+
+Modification Notice (Apache License, Version 2.0, Section 4(b)):
+  Consumes 100% uniform 4.125 bpw WHT128-HLUT4 quantized routed experts (15,744 / 15,744
+  routed experts across 40 backbone layers x 384 experts + 3 DSpark MTP stages x 128
+  experts, zero HLUT2/HLUT3 fallback), lossless BF16/FP32 non-expert spine (40L CED
+  MLA+CSA2, 40 shared experts, 32L DeepSeek-ViT, 3L DSpark), 12 lossless 8,192 B
+  DMA-aligned Engram shards (188.83 GiB, layers 1 & 14), and the 4-layer Dumitrescu
+  Cap. 5 Applied Ontology overlay (layers 36..39) published under kapitoshkina-ai.

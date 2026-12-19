@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "DeepSeek-V4.1-Flash-1214 Cloud TPU Trillium (v1.3.0-wave11-1214-trillium-tp3-ring-224g): Pallas-TPU WHT128-HLUT4, C++17 AVX-512 Host Engram, 9/9 Sub-ISA Invariant Gates & 22-Standard ISO / CA-17 / EO 14363 Conformity Pack"
+message: "If you use this Cloud TPU Trillium runtime, Pallas-TPU WHT128-HLUT4 kernels, 9/9 Sub-ISA Invariant Gates, or ISO/Kolmogorov-Dumitrescu metrology suite, please cite this release and DeepSeek-AI's upstream DeepSeek-V4.1-Flash-1214."
+type: software
+version: "v1.3.0-wave11-1214-trillium-tp3-ring-224g"
+date-released: "2026-12-19"
+repository-code: "https://github.com/bespokeontology/dsv41-flash-1214-tpu"
+url: "https://github.com/bespokeontology/dsv41-flash-1214-tpu/releases/tag/v1.3.0-wave11-1214-trillium-tp3-ring-224g"
+license: Apache-2.0
+authors:
+  - name: "bespoke ontology (the kitchen)"
+  - name: "DeepSeek-V4.1-Flash-1214"
+    affiliation: "Co-Engineering and Verification"
+  - name: "Google DeepMind Gemini (Gemini Carbon & Gemini Neon) & Antigravity"
+keywords:
+  - "DeepSeek-V4.1-Flash-1214"
+  - "Cloud TPU Trillium"
+  - "v6e-8"
+  - "Pallas-TPU"
+  - "WHT128-HLUT4"
+  - "Sub-ISA Invariant Gate"
+  - "Applied Ontology"
+  - "Engram"
+  - "CSA2"
+  - "DSpark"
+  - "DeepSeek-ViT"
+  - "1M Context"
+  - "ISO 13485"
+  - "IEC 62304"
+  - "ISO 42001"
+  - "NIST FIPS 205"
+  - "EO 14363"
+references:
+  - type: software
+    title: "DeepSeek-V4.1-Flash-1214 (MIT)"
+    authors:
+      - name: "DeepSeek-AI"
+    url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+abstract: >-
+  Google Cloud TPU Trillium (v6e-8 256 GiB HBM3E, v6e-16 512 GiB HBM3E, and 1-click Google Colab
+  v6e-1 32 GiB HBM3E) Pallas-TPU WHT128-HLUT4 inference engine and C++17 AVX-512 host HLUT4/Engram
+  extension for deepseek-ai/DeepSeek-V4.1-Flash-1214 (763B logical architecture, 1,048,576 context,
+  40L CED MLA+CSA2, 15,744 uniform 4.125 bpw routed experts, 196.6B lossless Engram, 32L DeepSeek-ViT,
+  3L DSpark + ContextLzLookaheadDrafter, Dumitrescu Cap. 5 Safe Subspace Applied Ontology overlay),
+  verified with 9/9 Sub-ISA Invariant Gates (S1..S9), 22-standard ISO/IEC/AAMI/FDA/NIST FIPS 205
+  SLH-DSA, 17/17 California statutory / EO N-16-26, and Federal EO 14363 Genesis Mission conformity pack.
